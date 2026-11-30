@@ -5,4 +5,4 @@ Sky Roller tarzı bir koşu oyunu için Unity'de hazırlanmış seviye ve ortam 
 - **Teknoloji:** Unity (URP), C#
 - **Amaç:** öğrenme projesi; seviye kurgusu ve ortam tasarımı
 
-İlgili proje: [Sky-Roller-klon-](https://github.com/Burak168ny/Sky-Roller-klon-) · Portfolyo: https://burak-unye.vercel.app
+İlgili proje: [Sky-Roller-clone](https://github.com/Burak168ny/Sky-Roller-clone) · Portfolyo: https://burak-unye.vercel.app
